@@ -1,0 +1,89 @@
+.main-background {
+    -fx-background-color: #1e1e24; /* Nền xám đen nhám */
+}
+/* Header */
+.header-box {
+    -fx-padding: 20px;
+    -fx-background-color: #15151a;
+}
+.title-text {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00d2d3;
+}
+.subtitle-text {
+    -fx-font-size: 16px;
+    -fx-text-fill: #8395a7;
+    -fx-font-weight: bold;
+}
+/* Chia cột */
+.center-container {
+    -fx-padding: 20px;
+}
+/* Thẻ Camera 3D */
+.camera-card {
+    -fx-background-color: #2f3640;
+    -fx-background-radius: 15px;
+    -fx-padding: 10px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.6), 15, 0, 0, 8);
+}
+/* Bảng Nhật ký (Log) */
+.log-card {
+    -fx-background-color: #2f3640;
+    -fx-background-radius: 15px;
+    -fx-padding: 15px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.6), 15, 0, 0, 8);
+}
+.log-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ff9f43;
+    -fx-padding: 0 0 10px 0;
+}
+.log-list {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: #222f3e;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+.log-list .list-cell {
+    -fx-text-fill: #ff6b6b; /* Lịch sử báo động đỏ chót */
+    -fx-padding: 8px;
+}
+.log-footer {
+    -fx-font-size: 14px;
+    -fx-text-fill: #c8d6e5;
+    -fx-padding: 10px 0 0 0;
+}
+/* Nút bấm Gradient */
+.footer-box { -fx-padding: 20px; }
+.btn-start {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-color: linear-gradient(to right, #10ac84, #1dd1a1);
+    -fx-padding: 15px 40px;
+    -fx-background-radius: 40px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(29, 209, 161, 0.4), 10, 0, 0, 3);
+}
+.btn-stop {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: white;
+    -fx-background-color: linear-gradient(to right, #ee5253, #ff6b6b);
+    -fx-padding: 15px 40px;
+    -fx-background-radius: 40px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(255, 107, 107, 0.4), 10, 0, 0, 3);
+}
+/* Hiệu ứng chớp đỏ toàn màn hình */
+.alarm-pulse {
+    -fx-background-color: #b33939;
+}
+
+.btn-start:hover {
+    -fx-scale-x: 1.05; /* Phóng to chiều ngang 5% */
+    -fx-scale-y: 1.05; /* Phóng to chiều dọc 5% */
+}
+/* Khi đưa chuột vào nút Tắt (Màu đỏ) */
